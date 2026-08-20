@@ -1,0 +1,6 @@
+{
+  "name": "CoopGuard - Poultry Farm IoT Monitor",
+  "description": "Native Android mobile dashboard for climate-smart poultry farm IoT sensor monitoring, AI welfare scoring, and ventilation recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
